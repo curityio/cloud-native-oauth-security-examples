@@ -14,7 +14,7 @@
  *  limitations under the License.
  */
 
-import fs from 'fs-extra';
+import fs from 'node:fs/promises';
 import {OrderDetails} from '../entities/orderDetails.js';
 import {OrderLine} from '../entities/orderLine.js';
 import {OrderSummary} from '../entities/orderSummary.js';
