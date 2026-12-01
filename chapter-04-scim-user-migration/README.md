@@ -121,7 +121,8 @@ The fine grained permissions associated to roles are also left in the business d
 ## Run the Code Example
 
 A Node.js console application is used to migrate users to the identity data.\
-The console app can be pointed to any authorization server that supports SCIM 2.0 standards.
+The console app can be pointed to any authorization server that supports SCIM 2.0 standards.\
+First, ensure that you have Node.js 24 or later installed.\
 
 ### Deploy an Authorization Server
 
@@ -148,7 +149,7 @@ The default OAuth configuration settings can be overridden if using a different 
 The program can be safely run multiple times if needed, and the simple migration code can be studied:
 
 ```bash
-npm install
+npm ci
 npm run migrate
 ```
 

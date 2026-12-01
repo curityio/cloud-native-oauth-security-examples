@@ -13,7 +13,7 @@ Run the following commands to deploy a Docker based authorization server:
 ```bash
 cd deployment
 docker pull curity.azurecr.io/curity/idsvr
-docker compose --project-name scim up
+docker compose --project-name scim up --force-recreate
 ```
 
 Then get a community edition license file for the Curity Identity Server.\
