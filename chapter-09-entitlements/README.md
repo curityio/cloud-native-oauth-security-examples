@@ -18,7 +18,7 @@ First ensure that you have these tools installed:
 - [kubectl](https://kubernetes.io/docs/tasks/tools)
 - [Helm](https://helm.sh/docs/intro/install)
 - [jq](https://jqlang.github.io/jq/download)
-- [Open Policy Agent](https://www.openpolicyagent.org/docs#running-opa)
+- [Open Policy Agent](https://www.openpolicyagent.org/docs#install-and-run-opa)
 
 ### Create the Cluster
 
