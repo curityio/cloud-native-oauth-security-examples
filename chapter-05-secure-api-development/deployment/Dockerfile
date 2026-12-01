@@ -7,7 +7,7 @@ COPY dist                /usr/api/dist
 COPY data/*              /usr/api/data/
 COPY package*.json       /usr/api/
 
-RUN npm clean-install --production
+RUN npm ci --omit-dev
 
 RUN groupadd --gid 10000 apiuser && useradd --uid 10001 --gid apiuser --shell /bin/bash --create-home apiuser
 USER 10001

@@ -4,7 +4,7 @@ WORKDIR /usr/oauth-agent
 COPY dist                /usr/oauth-agent/dist
 COPY package*.json       /usr/oauth-agent/
 
-RUN npm install --production
+RUN npm ci --omit-dev
 
 RUN groupadd --gid 10000 apiuser \
   && useradd --uid 10001 --gid apiuser --shell /bin/bash --create-home apiuser

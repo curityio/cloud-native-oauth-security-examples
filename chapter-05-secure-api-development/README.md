@@ -53,7 +53,7 @@ Ensure that you have Node.js 24 or later installed.\
 Then build and run the API, which listens on `http://localhost:3000`:
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 

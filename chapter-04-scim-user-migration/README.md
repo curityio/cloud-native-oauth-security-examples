@@ -149,7 +149,7 @@ The default OAuth configuration settings can be overridden if using a different 
 The program can be safely run multiple times if needed, and the simple migration code can be studied:
 
 ```bash
-npm install
+npm ci
 npm run migrate
 ```
 

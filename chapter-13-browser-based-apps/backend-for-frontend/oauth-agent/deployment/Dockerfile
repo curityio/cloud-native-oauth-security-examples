@@ -6,7 +6,7 @@ WORKDIR /usr/oauth-agent
 COPY /dist                /usr/oauth-agent/dist
 COPY /package*.json       /usr/oauth-agent/
 
-RUN npm clean-install --production
+RUN npm ci --omit-dev
 
 RUN groupadd --gid 10000 bffuser && useradd --uid 10001 --gid bffuser --shell /bin/bash --create-home bffuser
 USER 10001

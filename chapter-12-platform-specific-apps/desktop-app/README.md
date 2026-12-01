@@ -19,7 +19,7 @@ For example, on macOS use Keychain Access to add it to the system keystore.
 Then use the following commands to run the app:
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
