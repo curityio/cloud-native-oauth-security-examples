@@ -1,8 +1,8 @@
 {
     "compilerOptions": {
       "strict": true,
-      "module":"node20",
-      "moduleResolution": "node16",
+      "module":"nodenext",
+      "moduleResolution": "nodenext",
       "target": "ES2025",
       "lib": ["ES2025"],
       "types": ["node"]

@@ -19,10 +19,10 @@ const config: webpack.Configuration = {
             {
                 test: /\.(ts|tsx)$/,
                 use: [{
-                    loader: 'ts-loader',
+                    loader: 'esbuild-loader',
                     options: {
-                        onlyCompileBundledFiles: true,
-                        configFile: '../tsconfig-renderer.json',
+                        tsconfig: path.resolve(dirname, './tsconfig-renderer.json'),
+                        target: 'node24',
                     },
                 }],
                 exclude: /node_modules/
