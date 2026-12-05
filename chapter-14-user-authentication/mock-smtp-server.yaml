@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
       - name: smtpserver
-        image: maildev/maildev:latest
+        image: maildev/maildev:2.2.1
         env:
         - name: MAILDEV_INCOMING_USER
           value: 'noreply@democluster.example'
