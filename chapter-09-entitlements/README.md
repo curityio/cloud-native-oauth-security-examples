@@ -314,7 +314,7 @@ During development you can troubleshoot behavior if you write [OPA print stateme
 When you have finished testing, you can run this command to free resources:
 
 ```bash
-./7-delete-cluster.sh
+./delete-cluster.sh
 ```
 
 ### Further Information

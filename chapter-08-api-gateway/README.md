@@ -108,5 +108,5 @@ If you run into external connectivity problems, see the [Connectivity README](..
 Run this command to free resources:
 
 ```bash
-./6-delete-cluster.sh
+./delete-cluster.sh
 ```
