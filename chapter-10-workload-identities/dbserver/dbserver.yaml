@@ -64,7 +64,7 @@ spec:
           - name: svids
             mountPath: /svids
       - name: dbserver-spiffehelper
-        image: ghcr.io/spiffe/spiffe-helper:0.10.1
+        image: ghcr.io/spiffe/spiffe-helper:0.12.4
         args:
           - -config
           - /etc/helper.conf
@@ -83,7 +83,7 @@ spec:
             mountPath: /svids
       initContainers:
       - name: dbserver-spiffehelper-init
-        image: ghcr.io/spiffe/spiffe-helper:0.10.1
+        image: ghcr.io/spiffe/spiffe-helper:0.12.4
         args:
           - -config
           - /etc/helper-init.conf

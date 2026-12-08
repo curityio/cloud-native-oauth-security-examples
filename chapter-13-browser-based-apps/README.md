@@ -98,5 +98,5 @@ You can read more about other components and study their code:
 Run this command to free resources:
 
 ```bash
-./6-delete-cluster.sh
+./delete-cluster.sh
 ```

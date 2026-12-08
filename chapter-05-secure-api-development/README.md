@@ -49,11 +49,11 @@ REQUIRED_SCOPE='retail/orders'
 
 ### Start the API
 
-Ensure that you have Node.js 22 or later installed.\
+Ensure that you have Node.js 24 or later installed.\
 Then build and run the API, which listens on `http://localhost:3000`:
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
