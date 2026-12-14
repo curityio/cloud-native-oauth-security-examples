@@ -87,7 +87,7 @@ spec:
       - name: svids
         mountPath: /svids
   - name: dbserver-spiffehelper
-    image: ghcr.io/spiffe/spiffe-helper:0.10.1
+    image: ghcr.io/spiffe/spiffe-helper:0.12.4
     volumeMounts:
       - name: dbserver-spiffehelper-config
         mountPath: /service/helper.conf

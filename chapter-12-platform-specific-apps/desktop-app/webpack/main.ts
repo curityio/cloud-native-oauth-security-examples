@@ -3,6 +3,7 @@ import path from 'path';
 import webpack from 'webpack';
 
 const dirname = process.cwd();
+
 const config: webpack.Configuration = {
 
     target: 'electron-main',
@@ -19,10 +20,10 @@ const config: webpack.Configuration = {
             {
                 test: /\.ts$/,
                 use: [{
-                    loader: 'ts-loader',
+                    loader: 'esbuild-loader',
                     options: {
-                        onlyCompileBundledFiles: true,
-                        configFile: '../tsconfig-main.json',
+                        tsconfig: path.resolve(dirname, './tsconfig-main.json'),
+                        target: 'node24',
                     },
                 }],
                 exclude: /node_modules/

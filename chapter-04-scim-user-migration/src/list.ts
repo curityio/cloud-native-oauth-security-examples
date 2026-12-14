@@ -14,7 +14,7 @@
  *  limitations under the License.
  */
 
-import fs from 'fs-extra';
+import fs from 'node:fs/promises';
 import {Configuration} from './configuration.js';
 import {MigrationError} from './migrationError.js';
 import {ScimClient} from './scimClient.js';

@@ -19,12 +19,10 @@ export NODE_EXTRA_CA_CERTS='../../resources/apigateway/external-certs/democluste
 #
 # Install dependencies if required
 #
-if [ ! -d 'node_modules' ]; then
-  npm install
-  if [ $? -ne 0 ]; then
-    echo 'Problem encountered installing dependencies'
-    exit 1
-  fi
+npm ci
+if [ $? -ne 0 ]; then
+  echo 'Problem encountered installing dependencies'
+  exit 1
 fi
 
 #

@@ -1,13 +1,13 @@
 {
     "compilerOptions": {
         "strict": true,
-        "target": "ES2017",
-        "lib": ["ES2024", "DOM"],
+        "target": "ES2020",
+        "lib": ["ES2025", "DOM"],
         "jsx": "react",
-        "module": "ES2015",
-        "moduleResolution": "Bundler",
-        "allowSyntheticDefaultImports": true,
+        "module": "esnext",
+        "moduleResolution": "bundler",
         "outDir": "dist",
+        "rootDir": "src"
     },
     "include": [
         "./src",

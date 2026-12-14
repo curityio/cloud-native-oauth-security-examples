@@ -5,7 +5,7 @@ A desktop app that runs a code flow to authenticate users and get an access toke
 ## Prerequisites
 
 First run [deployment scripts](../README.md) to run backend components in a local Kubernetes cluster.\
-Install Node.js 22 or later, then trust the authorization server and API certificates:
+Install Node.js 24 or later, then trust the authorization server and API certificates:
 
 ```bash
 export NODE_EXTRA_CA_CERTS='../../resources/apigateway/external-certs/democluster.ca.pem'
@@ -19,7 +19,7 @@ For example, on macOS use Keychain Access to add it to the system keystore.
 Then use the following commands to run the app:
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 

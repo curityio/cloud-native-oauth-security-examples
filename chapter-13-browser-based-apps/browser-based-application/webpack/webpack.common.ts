@@ -32,7 +32,7 @@ const config: webpack.Configuration = {
         rules: [
             {
                 test: /\.(ts|tsx)$/,
-                use: 'ts-loader',
+                loader: 'esbuild-loader',
                 exclude: /node_modules/
             }
         ]

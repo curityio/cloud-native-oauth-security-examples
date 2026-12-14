@@ -14,7 +14,7 @@
  *  limitations under the License.
  */
 
-import fs from 'fs-extra';
+import fs from 'node:fs/promises';
 
 /*
  * Represents volatile business permissions that map to the role in the access token
