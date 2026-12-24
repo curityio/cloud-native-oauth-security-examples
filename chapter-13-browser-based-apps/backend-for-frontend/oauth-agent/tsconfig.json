@@ -1,13 +1,14 @@
 {
     "compilerOptions": {
         "strict": true,
-        "target": "ES2024",
-        "lib": ["ES2024"],
-        "module": "node20",
-        "moduleResolution": "node16",
-        "allowSyntheticDefaultImports": true,
-        "outDir": "./dist",
-        "sourceMap": true
+        "target": "ES2025",
+        "lib": ["ES2025"],
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "outDir": "dist",
+        "rootDir": "src",
+        "sourceMap": true,
+        "types": ["node"]
     },
     "include": [
         "src/**/*.ts"

@@ -99,7 +99,7 @@ echo 'Protecting secure environment variables ...'
 docker cp ./encrypt-util.sh curity:/tmp/
 docker exec -i curity bash -c 'chmod +x /tmp/encrypt-util.sh'
 
-docker cp curity:/opt/idsvr/etc/postgres-create_database.sql ./resources/postgres-schema.sql
+docker cp curity:/opt/idsvr/etc/postgres-create_database.sql ./resources/create-schema.sql
 if [ $? -ne 0 ]; then
   echo "*** Problem encountered getting the Postgres database script"
   exit 1

@@ -1,4 +1,4 @@
-FROM node:22-bookworm-slim
+FROM node:24-trixie-slim
 
 RUN apt-get update && apt-get install curl -y
 
@@ -6,7 +6,7 @@ WORKDIR /usr/oauth-agent
 COPY /dist                /usr/oauth-agent/dist
 COPY /package*.json       /usr/oauth-agent/
 
-RUN npm clean-install --production
+RUN npm ci --omit-dev
 
 RUN groupadd --gid 10000 bffuser && useradd --uid 10001 --gid bffuser --shell /bin/bash --create-home bffuser
 USER 10001

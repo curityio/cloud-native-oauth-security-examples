@@ -1,7 +1,7 @@
 #
 # The main container where we can run a shell and manually call the database server
 #
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 RUN apt-get update && apt-get install -y postgresql-client
 
 RUN groupadd --gid 10001 dbclient \
